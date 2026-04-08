@@ -1,0 +1,106 @@
+@startuml deployment_diagram
+!theme plain
+skinparam backgroundColor white
+skinparam defaultFontSize 11
+skinparam rectangleBorderThickness 2
+skinparam legendBorderThickness 1
+
+title **Диаграмма автоматизации развёртывания «Будущее 2.0»**\nYandex Cloud · IaaS · Terraform
+
+skinparam rectangle {
+  BackgroundColor<<terraform>> #E8F5E9
+  BorderColor<<terraform>> #388E3C
+  BackgroundColor<<manual>> #FFF3E0
+  BorderColor<<manual>> #E65100
+  BackgroundColor<<subnet>> #E3F2FD
+  BorderColor<<subnet>> #1565C0
+  BackgroundColor<<vpc>> #F3E5F5
+  BorderColor<<vpc>> #6A1B9A
+  BackgroundColor<<legacy>> #FFEBEE
+  BorderColor<<legacy>> #C62828
+  BackgroundColor<<security>> #FCE4EC
+  BorderColor<<security>> #AD1457
+}
+
+rectangle "**VPC: future20-vpc** (10.10.0.0/16)" <<vpc>> {
+
+  rectangle "**DMZ** — 10.10.0.0/24" <<subnet>> {
+    rectangle "**Bastion**\n2 vCPU, 2 GB\nPublic IP" <<terraform>> as bastion
+    rectangle "**NAT Gateway**" <<terraform>> as nat
+  }
+
+  rectangle "**Data Platform** — 10.10.4.0/24" <<subnet>> {
+    rectangle "**Kafka**\n4 vCPU, 8 GB\n+ 200 GB SSD" <<terraform>> as kafka
+    rectangle "**Airflow**\n4 vCPU, 8 GB" <<terraform>> as airflow
+    rectangle "**Lakehouse**\n4 vCPU, 16 GB\n+ 500 GB SSD" <<terraform>> as lakehouse
+    rectangle "**DataHub**\n2 vCPU, 4 GB" <<terraform>> as datahub
+    rectangle "**Self-Service Portal**\n2 vCPU, 4 GB" <<terraform>> as portal
+    rectangle "**Legacy Bridge**\n2 vCPU, 4 GB" <<terraform>> as bridge
+    rectangle "**S3: Data Lake**\nВерсионирование\nLifecycle 90d → COLD" <<terraform>> as s3lake
+    rectangle "**S3: Backups**\nTTL 365 дней" <<terraform>> as s3backup
+  }
+
+  rectangle "**Clinic** — 10.10.1.0/24" <<subnet>> {
+    rectangle "**Medical Core**\nEHR, Billing\n4 vCPU, 8 GB" <<terraform>> as clinic
+    rectangle "Настройка EHR / HL7" <<manual>> as clinic_manual
+  }
+
+  rectangle "**Fintech** — 10.10.2.0/24" <<subnet>> {
+    rectangle "**Fintech App**\nGo + Java\n4 vCPU, 8 GB" <<terraform>> as fintech
+    rectangle "Банковские\nсертификаты" <<manual>> as fintech_manual
+  }
+
+  rectangle "**AI** — 10.10.3.0/24 (зона b)" <<subnet>> {
+    rectangle "**AI Platform**\nML Training / Inference\n8 vCPU, 32 GB" <<terraform>> as ai
+    rectangle "ML-модели\nОбучение" <<manual>> as ai_manual
+  }
+
+  rectangle "**Partners** — 10.10.5.0/24 (зона b)" <<subnet>> {
+    rectangle "**Onboarding Zone**\n2 vCPU, 4 GB" <<terraform>> as partners
+    rectangle "Контракты\nпартнёров" <<manual>> as partners_manual
+  }
+
+  rectangle "**Backoffice** — 10.10.6.0/24" <<subnet>> {
+    rectangle "**Backoffice App**\nHR, Инвентарь\n2 vCPU, 4 GB" <<terraform>> as backoffice
+  }
+
+  rectangle "**Security & Governance** (сквозной)" <<security>> {
+    rectangle "**Группы безопасности**\nsg-bastion, sg-internal,\nsg-data-platform" <<terraform>> as sg
+    rectangle "**DNS-зона**\nfuture20.internal" <<terraform>> as dns
+    rectangle "IAM-политики\nСертификаты TLS\nАудит" <<manual>> as iam
+    rectangle "Мониторинг\nGrafana / Alerts" <<manual>> as monitoring
+  }
+}
+
+rectangle "**Legacy (on-premise / переходный период)**" <<legacy>> {
+  rectangle "**DWH**\nSQL Server 2008" <<manual>> as dwh
+  rectangle "**ESB**\nApache Camel" <<manual>> as esb
+  rectangle "**BI**\nPower BI" <<manual>> as bi
+  rectangle "**PowerBuilder**\nUI операторов" <<manual>> as pb
+}
+
+' ── Связи ──────────────────────────────────────────────────────────
+
+dwh -[#555,dashed]-> bridge : CDC / миграция
+bridge --> kafka : события
+kafka --> airflow : триггеры пайплайнов
+airflow --> lakehouse : ETL / ELT
+lakehouse --> portal : витрины данных
+datahub ..> lakehouse : lineage
+clinic --> kafka : операционные\nсобытия
+fintech --> kafka : транзакции
+ai --> lakehouse : результаты\ninference
+partners --> kafka : данные\nпартнёров
+bastion -[#555]-> clinic : SSH
+bastion -[#555]-> fintech : SSH
+bastion -[#555]-> kafka : SSH
+
+legend right
+  |= Цвет |= Значение |
+  |<#E8F5E9> | Управляется **Terraform** (автоматизировано) |
+  |<#FFF3E0> | Настраивается **вручную** / другими инструментами |
+  |<#E3F2FD> | Подсеть (доменная изоляция) |
+  |<#FFEBEE> | Legacy (on-premise, вне облака) |
+endlegend
+
+@enduml

@@ -1,0 +1,127 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="29.6.1">
+  <diagram name="Future2.0-Containers" id="Rx9EQU_bGqEf3mPX8MHj">
+    <mxGraphModel dx="2937" dy="4882" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-208" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=13;" value="Person&#xa;Бизнес-пользователь / аналитик&#xa;&#xa;Строит отчёты и анализирует KPI" vertex="1">
+          <mxGeometry height="140" width="70" x="2280" y="-1150" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-209" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=13;" value="Person&#xa;Оператор клиники&#xa;&#xa;Работает с медданными в операционных системах" vertex="1">
+          <mxGeometry height="140" width="70" x="2280" y="-858.14" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-210" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontSize=13;" value="Person&#xa;Команда нового домена&#xa;&#xa;Подключает новые бизнесы и наборы данных" vertex="1">
+          <mxGeometry height="140" width="70" x="4270" y="-130" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-211" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#f5f5f5;fontStyle=1;fontSize=14;align=left;spacingLeft=12;verticalAlign=top;spacingTop=8;" value="Software System&#xa;Medical Core Domain" vertex="1">
+          <mxGeometry height="400" width="400" x="2495" y="-900" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-212" parent="0ZdZ1SF8xzzaAW_TzEOj-211" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;" value="Container&#xa;Medical Core Systems&#xa;&#xa;EHR / scheduling / billing" vertex="1">
+          <mxGeometry height="107.6923076923077" width="312.5" x="37.5" y="61.53846153846154" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-213" parent="0ZdZ1SF8xzzaAW_TzEOj-211" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffe6cc;" value="Container&#xa;Clinical Data Store&#xa;&#xa;Медкарты, истории болезни, исследования&#xa;Не входит в self-service витрину" vertex="1">
+          <mxGeometry height="130.76923076923077" width="312.5" x="37.5" y="223.0769230769231" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-214" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#f5f5f5;fontStyle=1;fontSize=14;align=left;spacingLeft=12;verticalAlign=top;spacingTop=8;" value="Software System&#xa;Fintech Domain" vertex="1">
+          <mxGeometry height="220" width="400" x="2495" y="-190" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-215" parent="0ZdZ1SF8xzzaAW_TzEOj-214" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;" value="Container&#xa;Fintech Platform&#xa;&#xa;Счета, кредиты, платежи" vertex="1">
+          <mxGeometry height="90.58823529411767" width="312.5" x="37.5" y="71.1764705882353" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-216" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#f5f5f5;fontStyle=1;fontSize=14;align=left;spacingLeft=12;verticalAlign=top;spacingTop=8;" value="Software System&#xa;AI Domain" vertex="1">
+          <mxGeometry height="220" width="400" x="2495" y="-460" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-217" parent="0ZdZ1SF8xzzaAW_TzEOj-216" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;" value="Container&#xa;AI Platform&#xa;&#xa;Training / inference / feature pipelines" vertex="1">
+          <mxGeometry height="90.58823529411767" width="312.5" x="37.5" y="71.1764705882353" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-218" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=3;fillColor=#dae8fc;fontStyle=1;fontSize=16;align=center;spacingLeft=12;verticalAlign=top;spacingTop=10;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;container=0;" value="Software System&lt;br&gt;Future 2.0 Data Platform (целевая архитектура через год)" vertex="1">
+          <mxGeometry height="1330" width="1210" x="2950" y="-1220" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-239" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#fff2cc;strokeColor=#d6b656;" value="Ключевые бизнес-сценарии&#xa;BS1 — быстрая подготовка отчётности&#xa;BS2 — независимое развитие финтех- и AI-направлений&#xa;BS3 — масштабирование под новые бизнесы&#xa;BS4 — единое управление доступом и соответствие требованиям" vertex="1">
+          <mxGeometry height="120" width="360" x="2520" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-240" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-208" target="0ZdZ1SF8xzzaAW_TzEOj-219" value="Строит отчёты и анализирует KPI (BS1)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-241" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-209" target="0ZdZ1SF8xzzaAW_TzEOj-212" value="Работает в операционном контуре">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-242" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-210" target="0ZdZ1SF8xzzaAW_TzEOj-224" value="Подключает новый бизнес / партнёра (BS3)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-243" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-215" target="0ZdZ1SF8xzzaAW_TzEOj-223" value="Финансовые события и справочники (BS1, BS2)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-244" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-212" style="" target="0ZdZ1SF8xzzaAW_TzEOj-223" value="Операционные события и справочники (BS1, BS3)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-245" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-213" target="0ZdZ1SF8xzzaAW_TzEOj-217" value="Медицинские данные используются только в AI-контуре">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-246" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-217" target="0ZdZ1SF8xzzaAW_TzEOj-223" value="AI features / inference events (BS2)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-219" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Container&#xa;Self-Service Data Portal&#xa;&#xa;Портал отчётности и ad-hoc аналитики&#xa;Поддерживает BS1, BS3" vertex="1">
+          <mxGeometry height="100" width="240" x="3000" y="-1130" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-220" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Container&#xa;Semantic / Metrics Layer&#xa;&#xa;Единые KPI, бизнес-метрики и definitions&#xa;Поддерживает BS1, BS3" vertex="1">
+          <mxGeometry height="100" width="242.84" x="3772.16" y="-1130" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-221" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Container&#xa;Access &amp; Policy Service&#xa;&#xa;RBAC/ABAC, masking, audit&#xa;Поддерживает BS4" vertex="1">
+          <mxGeometry height="121.86" width="234.61" x="3250" y="-840" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-222" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Container&#xa;Data Catalog &amp; Governance&#xa;&#xa;Каталог, lineage, ownership&#xa;Поддерживает BS3, BS4" vertex="1">
+          <mxGeometry height="100" width="240" x="3000" y="-690" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-223" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Container&#xa;Integration Platform&#xa;&#xa;CDC + event bus + API ingestion&#xa;Поддерживает BS2, BS3" vertex="1">
+          <mxGeometry height="117.44" width="227.25" x="3180" y="-416.26" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-224" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#ffffff;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Container&#xa;Partner Onboarding Zone&#xa;&#xa;Типовой контур подключения новых бизнесов&#xa;Поддерживает BS3" vertex="1">
+          <mxGeometry height="117.44" width="244.61" x="3650" y="-120" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-225" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#d5e8d4;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Container&#xa;Domain Data Products / Lakehouse&#xa;&#xa;Доменные наборы данных: Finance / Corporate / Partner / AI features&#xa;Поддерживает BS1, BS2, BS3" vertex="1">
+          <mxGeometry height="145.81" width="391.57" x="3700" y="-700" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-226" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;fillColor=#d5e8d4;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Container&#xa;Curated Enterprise Marts&#xa;&#xa;Быстрая управленческая и регуляторная отчётность&#xa;Поддерживает BS1" vertex="1">
+          <mxGeometry height="117.67" width="271.57" x="3540" y="-950" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-227" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=13;dashed=1;fillColor=#fff2cc;movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" value="Container&#xa;Legacy Integration Bridge&#xa;&#xa;Переходный доступ к DWH / ESB / BI вне критического пути&#xa;Поддерживает временный coexistence" vertex="1">
+          <mxGeometry height="111.8" width="275.39" x="3155.93" y="-112" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-228" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-224" style="movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="0ZdZ1SF8xzzaAW_TzEOj-223" value="Типовой ingestion flow (BS3)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-229" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-223" style="movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="0ZdZ1SF8xzzaAW_TzEOj-225" value="Поставка доменных data products (BS2, BS3)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-230" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-222" style="movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="0ZdZ1SF8xzzaAW_TzEOj-225" value="Metadata, lineage, ownership (BS3)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-231" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-221" style="movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="0ZdZ1SF8xzzaAW_TzEOj-225" value="Политики доступа к наборам данных (BS4)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-232" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-225" style="movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="0ZdZ1SF8xzzaAW_TzEOj-226" value="Подготовка curated marts (BS1)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-233" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-225" style="movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="0ZdZ1SF8xzzaAW_TzEOj-220" value="Единая семантика и KPI (BS1, BS3)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-234" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-220" style="movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="0ZdZ1SF8xzzaAW_TzEOj-219" value="Self-service по единым definitions (BS1, BS3)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-235" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-221" style="movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="0ZdZ1SF8xzzaAW_TzEOj-219" value="Контроль доступа, masking, audit (BS4)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-236" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-222" style="movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="0ZdZ1SF8xzzaAW_TzEOj-219" value="Каталог и поиск доступных датасетов (BS3)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-237" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-227" style="movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="0ZdZ1SF8xzzaAW_TzEOj-223" value="Переходная интеграция из legacy">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0ZdZ1SF8xzzaAW_TzEOj-238" edge="1" parent="1" source="0ZdZ1SF8xzzaAW_TzEOj-226" style="movable=0;resizable=0;rotatable=0;deletable=0;editable=0;locked=1;connectable=0;" target="0ZdZ1SF8xzzaAW_TzEOj-219" value="Быстрая отчётность для бизнеса (BS1)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
