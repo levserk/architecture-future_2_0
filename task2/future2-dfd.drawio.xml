@@ -1,0 +1,167 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0">
+  <diagram id="Future2-Task2-DFD" name="Future2-Task2-DFD">
+    <mxGraphModel dx="-565" dy="4110" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="OtcQK7euSAfmz-lCNIim-98" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="Домен «Внутренние операции»" vertex="1">
+          <mxGeometry height="70" width="280" x="4019.9971428571434" y="-1170.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-99" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="BI / Портал самообслуживания" vertex="1">
+          <mxGeometry height="70" width="300" x="4409.997142857143" y="-1310.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-100" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="Домен «Финтех»" vertex="1">
+          <mxGeometry height="70" width="250" x="5159.997142857143" y="-854.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-101" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="Домен «Клиника»" vertex="1">
+          <mxGeometry height="80" width="220" x="3799.997142857143" y="-980.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-102" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fontStyle=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Домен «Платформа данных»" vertex="1">
+          <mxGeometry height="180" width="420" x="4299.997142857143" y="-890.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-103" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="Домен «Медицинский ИИ»" vertex="1">
+          <mxGeometry height="80" width="250" x="5039.997142857143" y="-1060.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-104" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="Домен «Партнёры: мед. оборудование»" vertex="1">
+          <mxGeometry height="80" width="260" x="3779.997142857143" y="-610.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-105" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="Домен «Безопасность и управление данными»" vertex="1">
+          <mxGeometry height="80" width="300" x="3970" y="-420" as="geometry" />
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-106" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;dashed=1;" value="Legacy DWH (SQL Server 2008)" vertex="1">
+          <mxGeometry height="70" width="280" x="4399.997142857143" y="-400.00428571428534" as="geometry" />
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-107" parent="1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;" value="Домен «Партнёры: фармацевтика»" vertex="1">
+          <mxGeometry height="80" width="300" x="4779.997142857143" y="-520.0042857142853" as="geometry" />
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-108" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeWidth=1;" value="Сценарии:&#xa;S1 — быстрая отчётность&#xa;S2 — независимое развитие финтеха&#xa;S3 — использование ИИ&#xa;S4 — подключение новых партнёров&#xa;S5 — управление доступом и соответствие требованиям" vertex="1">
+          <mxGeometry height="100" width="420" x="5074.997142857143" y="-420.00428571428534" as="geometry" />
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-109" edge="1" parent="1" source="OtcQK7euSAfmz-lCNIim-98" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="OtcQK7euSAfmz-lCNIim-102" value="HR, инвентарь, управленческие данные (S1)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4160" y="-1030" />
+              <mxPoint x="4420" y="-1030" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-110" edge="1" parent="1" source="OtcQK7euSAfmz-lCNIim-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;align=center;" target="OtcQK7euSAfmz-lCNIim-99" value="Доменные витрины для отчётов и self-service (S1)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4560" y="-1020" />
+              <mxPoint x="4560" y="-1020" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-111" edge="1" parent="1" source="OtcQK7euSAfmz-lCNIim-100" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;exitX=0;exitY=0.25;exitDx=0;exitDy=0;" value="Фин. транзакции, кредиты, продукты (S1,S2)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5160" y="-840" />
+            </Array>
+            <mxPoint x="5179.997142857143" y="-1180.0000000000002" as="sourcePoint" />
+            <mxPoint x="4718" y="-840" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-112" edge="1" parent="1" source="OtcQK7euSAfmz-lCNIim-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="OtcQK7euSAfmz-lCNIim-100" value="Агрегаты, фичи скоринга, отчёты (S1,S2)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5310" y="-790" />
+              <mxPoint x="5310" y="-790" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-113" edge="1" parent="1" source="OtcQK7euSAfmz-lCNIim-101" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="OtcQK7euSAfmz-lCNIim-102" value="Опер. мед. события, обезличенные данные (S1,S3)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4340" y="-940" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-114" edge="1" parent="1" source="OtcQK7euSAfmz-lCNIim-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="OtcQK7euSAfmz-lCNIim-101" value="Отчёты по клинике, рекомендации ИИ (S1,S3)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3910" y="-860" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-115" edge="1" parent="1" source="OtcQK7euSAfmz-lCNIim-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.951;exitY=0.021;exitDx=0;exitDy=0;exitPerimeter=0;" target="OtcQK7euSAfmz-lCNIim-103" value="Обезличенные датасеты и фичи для моделей (S3)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4699" y="-889" />
+              <mxPoint x="4700" y="-930" />
+              <mxPoint x="5165" y="-930" />
+            </Array>
+            <mxPoint x="4690" y="-900" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-116" edge="1" parent="1" source="OtcQK7euSAfmz-lCNIim-103" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" value="Результаты скоринга и предсказания (S3)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4650" y="-1020" />
+            </Array>
+            <mxPoint x="4949.997142857143" y="-1220.0042857142853" as="sourcePoint" />
+            <mxPoint x="4650" y="-890.0042857142853" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-117" edge="1" parent="1" source="OtcQK7euSAfmz-lCNIim-104" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" target="OtcQK7euSAfmz-lCNIim-102" value="Телеметрия и статусы оборудования (S4)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3975" y="-760" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-118" edge="1" parent="1" source="OtcQK7euSAfmz-lCNIim-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="OtcQK7euSAfmz-lCNIim-104" value="Аналитика загрузки и отказов, предиктивное обслуживание (S4)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3860" y="-800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-119" edge="1" parent="1" source="OtcQK7euSAfmz-lCNIim-107" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="OtcQK7euSAfmz-lCNIim-102" value="Каталоги препаратов, поставки, исследования (S4)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4880" y="-650" />
+              <mxPoint x="4640" y="-650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-120" edge="1" parent="1" source="OtcQK7euSAfmz-lCNIim-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="OtcQK7euSAfmz-lCNIim-107" value="Агрегаты по назначениям и эффективности (S4)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="5005" y="-740" />
+            </Array>
+            <mxPoint x="4739.997142857143" y="-800" as="sourcePoint" />
+            <mxPoint x="5080" y="-550.0042857142853" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-121" edge="1" parent="1" source="OtcQK7euSAfmz-lCNIim-105" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="OtcQK7euSAfmz-lCNIim-102" value="Политики доступа, маскирование, стандарты (S5)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4390" y="-380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-122" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" target="OtcQK7euSAfmz-lCNIim-105" value="События аудита, логи доступа, каталоги (S5)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4350" y="-709" />
+              <mxPoint x="4350" y="-580" />
+              <mxPoint x="4120" y="-580" />
+            </Array>
+            <mxPoint x="4350" y="-710" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OtcQK7euSAfmz-lCNIim-123" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;" value="Исторические данные, миграция в Lakehouse (S1–S4)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4539.65" y="-660" />
+              <mxPoint x="4539.65" y="-660" />
+            </Array>
+            <mxPoint x="4539.65" y="-400.0042857142853" as="sourcePoint" />
+            <mxPoint x="4539.65" y="-710.0042857142853" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
