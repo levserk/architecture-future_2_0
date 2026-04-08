@@ -100,84 +100,84 @@ variable "vm_configs" {
   default = {
     # ── Data Platform ──────────────────────────────────────────────────────
     kafka = {
-      cores         = 2
-      memory        = 2
-      core_fraction = 20
-      disk_size     = 10
+      cores         = 4
+      memory        = 8
+      core_fraction = 100
+      disk_size     = 100
       subnet_key    = "data-platform"
       description   = "Apache Kafka — event bus, CDC-потоки"
     }
     airflow = {
-      cores         = 2
-      memory        = 2
-      core_fraction = 20
-      disk_size     = 10
+      cores         = 4
+      memory        = 8
+      core_fraction = 100
+      disk_size     = 80
       subnet_key    = "data-platform"
       description   = "Apache Airflow — оркестрация пайплайнов"
     }
     lakehouse = {
-      cores         = 2
-      memory        = 2
-      core_fraction = 20
-      disk_size     = 10
+      cores         = 4
+      memory        = 16
+      core_fraction = 100
+      disk_size     = 200
       subnet_key    = "data-platform"
       description   = "Lakehouse (Apache Iceberg) — доменные витрины"
     }
     datahub = {
       cores         = 2
-      memory        = 2
-      core_fraction = 20
-      disk_size     = 10
+      memory        = 4
+      core_fraction = 50
+      disk_size     = 50
       subnet_key    = "data-platform"
       description   = "DataHub — каталог данных, lineage"
     }
     selfservice-portal = {
       cores         = 2
-      memory        = 2
-      core_fraction = 20
-      disk_size     = 10
+      memory        = 4
+      core_fraction = 50
+      disk_size     = 30
       subnet_key    = "data-platform"
       description   = "Self-Service портал отчётности"
     }
 
     # ── Доменные сервисы ───────────────────────────────────────────────────
     clinic-core = {
-      cores         = 2
-      memory        = 2
-      core_fraction = 20
-      disk_size     = 10
+      cores         = 4
+      memory        = 8
+      core_fraction = 100
+      disk_size     = 100
       subnet_key    = "clinic"
       description   = "Medical Core — EHR, scheduling, billing"
     }
     fintech-app = {
-      cores         = 2
-      memory        = 2
-      core_fraction = 20
-      disk_size     = 10
+      cores         = 4
+      memory        = 8
+      core_fraction = 100
+      disk_size     = 80
       subnet_key    = "fintech"
       description   = "Финтех-сервисы — счета, кредиты, платежи"
     }
     ai-platform = {
-      cores         = 2
-      memory        = 2
-      core_fraction = 20
-      disk_size     = 10
+      cores         = 8
+      memory        = 32
+      core_fraction = 100
+      disk_size     = 200
       subnet_key    = "ai"
       description   = "AI Platform — обучение моделей, inference"
     }
     partner-onboarding = {
       cores         = 2
-      memory        = 2
-      core_fraction = 20
-      disk_size     = 10
+      memory        = 4
+      core_fraction = 50
+      disk_size     = 40
       subnet_key    = "partners"
       description   = "Partner Onboarding Zone — типовой ingestion"
     }
     backoffice-app = {
       cores         = 2
-      memory        = 2
-      core_fraction = 20
-      disk_size     = 10
+      memory        = 4
+      core_fraction = 50
+      disk_size     = 40
       subnet_key    = "backoffice"
       description   = "Внутренние операции — HR, инвентарь"
     }
@@ -187,15 +187,15 @@ variable "vm_configs" {
       cores         = 2
       memory        = 2
       core_fraction = 20
-      disk_size     = 10
+      disk_size     = 15
       subnet_key    = "dmz"
       description   = "Bastion host — SSH-доступ в приватные подсети"
     }
     legacy-bridge = {
       cores         = 2
-      memory        = 2
-      core_fraction = 20
-      disk_size     = 10
+      memory        = 4
+      core_fraction = 50
+      disk_size     = 50
       subnet_key    = "data-platform"
       description   = "Legacy bridge — миграционный мост к DWH (SQL Server 2008)"
     }
